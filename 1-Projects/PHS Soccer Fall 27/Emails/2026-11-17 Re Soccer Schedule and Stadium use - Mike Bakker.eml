@@ -1,0 +1,230 @@
+Delivered-To: jyounker@northmen.org
+Received: by 2002:a05:622a:8602:20b0:555:4d31:6691 with SMTP id ma2-n2csp4820912qtb;
+        Tue, 17 Nov 2026 04:57:35 -0800 (PST)
+X-Received: by 2002:a05:690e:1442:b0:67d:a798:40af with SMTP id 956f58d0204a3-67da7984c41mr9410845d50.4.1794920255194;
+        Tue, 17 Nov 2026 04:57:35 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1794920255; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=kjv+Edz4s8amSkqv7xLVixNG3F+hlMTzpd59oP+WUOTIRXtmFH8I17BF2qVwOL+nI6
+         lk9jsI2GpGDqSlmVJxPNz2HSEut89N/7Yt5rAC4ZASt+wY60ol7MRKGEEEcBmCcOKcu4
+         JOStqlONqG8Q9iZJf0+bAnRr+NIF+9Lui2QzImeR1dYdqdpFOMLBr0hmc8ySI9QBsYmA
+         wt4tqx5NMu5mxvaZL2s6CR13cokjCRd79gPjMeTFr2Bhq149x5JyAIhGtCWGatPVbas5
+         H8MWo9aWtL7FxOJtk73B+lusSRXwRnMkDU+7e9yWadwyoXOdgOMHc6ksI1KaNyQ2YaiX
+         kfyA==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=KcpbIM25EfoeDWvdGr8EFVDil6ZrXxO/MiSn0K9F7cU=;
+        fh=x9JWbIs2OXuf38cLrBdbO409JbXB46rFIOYmL67IRpk=;
+        b=BNyy9mVPlibXVD2yVjQe7iw/oh/PTE2DG3R0FkSQE1apGfRuAkgUxwrzu2SPYdA/na
+         Xg1pJB0E5ioxXJOjWjRy7xlhi3tERd/s3yk7YWJ2Uf/jf3P79QxbQJFkp/dwm0u3TCwe
+         Gm1YtVQxz8nQsGxLP9t1ndxoGXjNHI0uNYcWJI52Y30zplsPiMPh2B19jkpbevIx7PNn
+         MIJg1fpzOvnHrHhqrp/oiICUchikLpx+S1mXIfhpX9xYumIFyU+VOyA3pwqdgNo25eXX
+         Aw4pOme3shmTcz9yZ9DU0Tc+0IcIrK6y1jlERqH1ITZSVLGqABb98IbxO9hGFEgwYi9w
+         kecQ==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@northmen.org header.s=google header.b=NOdebQ0J;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=mbakker@northmen.org;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=northmen.org;
+       dara=neutral header.i=@northmen.org
+Return-Path: <mbakker@northmen.org>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 956f58d0204a3-67db1bfc7bbsor3992790d50.1.2026.11.17.04.57.35
+        for <jyounker@northmen.org>
+        (Google Transport Security);
+        Tue, 17 Nov 2026 04:57:35 -0800 (PST)
+Received-SPF: pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@northmen.org header.s=google header.b=NOdebQ0J;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=mbakker@northmen.org;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=northmen.org;
+       dara=neutral header.i=@northmen.org
+ARC-Seal: i=1; a=rsa-sha256; t=1794920255; cv=none;
+        d=google.com; s=arc-20260327;
+        b=loSy8DzkQMsItrAxbuZSLjJ5LHIOdBZDy2X4rAm4zQG+VLSVjdeVRxV13PBYcGSxa4
+         d/NB66MVmVse2MSoQleUJUwfiu/i9kECid9PiuVvKFhp9diPi62HRSoIuZgIU3Xe94xV
+         JSKGu+zibDtIP5/OgUUz7iKEdWqKFVJ3yQXOKjnmuhxSwuzwqiXXbXBqm7F8VdH+0/Fm
+         9BEsxx6sEhz8uGIhbcWEr8rgEoJa2YfNIBiTVopXMwVkjoiDRNfgv9KRWfoXrVaK6muJ
+         vFkW+tw/LPmBt/xCU9QKfcGahQO2Sk/XK2XhYL3nd8p/x55VuXcmi3PxFW3FgC3O8mbZ
+         MucA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=KcpbIM25EfoeDWvdGr8EFVDil6ZrXxO/MiSn0K9F7cU=;
+        fh=x9JWbIs2OXuf38cLrBdbO409JbXB46rFIOYmL67IRpk=;
+        b=J3SvkQLWw6RRgRJLJJLHACgTVW1AkZ6U135Y4eoFfTCTlo0qSf4o9NR9q0v+v5onhp
+         Uchzu5s/jDW67HlG5JeKjWu/PR2QfhjVlCEBU3f0JNicbpZW0wzT3Z0gLzwZS73j2qa0
+         KcEBNL9LlioOHxeCebcfrbvIW8mKeYteFv//HlDJ0gaUfn58cZTR/WHYD1DqQnEv30YQ
+         QOP4LbdtO3HQkXBT52IBv5FqP+mP/Zy8qUTcMEZygxW5v9y0IgLTZfjrvmROizt/lTpX
+         TQHQv/YdlXd8suXlRStu3ARZKpFTKSuQCSy/1Xe5NqK2Ekf7CzNDK0rFf5wYE9o925QK
+         5g4w==;
+        darn=northmen.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=northmen.org; s=google; t=1794920255; x=1795525055; darn=northmen.org;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=KcpbIM25EfoeDWvdGr8EFVDil6ZrXxO/MiSn0K9F7cU=;
+        b=NOdebQ0JDBD66hncYzKFZINW5HHDYo7hQWHbFrhKXlisA4NwGC/UjLmD0nvmmN9wAg
+         +MpG3Qcd5SWVBOERmp7JAvbiXU12b9Ijj1B6c7OgBAtRYRx5kbRXFFbsKPYrqTRPZ3G3
+         qo5Qxfk87gJvU8Aa5p94m/fLVena7k5FxbKAFwAiyPdEi2gOwJTgG2Jdlhp+PZ7hiHYK
+         4k28nchex/bFmJK0oK88NiheiPOc0c92W85gXTTwD5xEaqD3c6oCJhYwxskw74TLr9WG
+         e48StlDMlX8FfRQb9MmIJ9IB7g17Oc8daoXMSn5LMqBawHpvihzp/yLNISpb6KdT39aL
+         1Jrw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1794920255; x=1795525055;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=KcpbIM25EfoeDWvdGr8EFVDil6ZrXxO/MiSn0K9F7cU=;
+        b=t7j3lHy5bwJInoCczlOSMGUOxCB84kxnxHEX+p4G2Xu05i8W+tPbVb55kK8AEKNCqm
+         kGmDLPb4cq7kIe5OlzIMaNSxTWSy4U03NwHjR71N4wDULWKEkkozuBmQbG57lc1TGGdz
+         y9R4/N9BSFb6DvIagtwk1P0RWFpGVil9WfEfbZdnKQ6RJe3Zfc2KQCaGXDjX5miGBT7A
+         z2qInyEU/oVJfBn7F6TTjg5e/eLewhB1TSC4JHdsQWcG9v9JQqX43UCrS10nm7J7+DMS
+         1J1on6z7/t8GmEEFVkUhJJTYTUa0d+qxbBxMbleGhNsyK5g05uo1VCh8MGKTM/KBmpFd
+         FJug==
+X-Gm-Message-State: APuU4Z82TysUm9OFEL8FqtqWvkgu7W+StW41KEe5f2RxvFfTrtKNU6Pa
+	ZoiOsNakClE3qbGB4iOcYT4P1senIJScpiuEtAXnzpY739E/OTDkUktk8KT4fjmGvJ/gvYtTSEE
+	wzx6Btm2+5RuNLlyKtwksWyOICDmsC+sfzVNLB38w+L2L8/44UUjJwnWrx+XofjUang8ElfFH8g
+	MZphGPDWiMJ8bkVB+TZQa3Bg1LFeL/647/pRJI/b8p
+X-Gm-Gg: AZFdTZcOpUjEspSef1T88vFL19cQ8iD8dOW7J48EAFHhWW4kEpUdAPvBVwSMf2dbnB4
+	FuSf32Du/IE6bgwP+1Bqm6QC94aKPJcDXr7DJm3OXFd7In6xNIZZPSlGhmmOtwkGA+qDAqGS7zO
+	3ky8D6kNeUW6ye2Dndg4TE+f1eM1GDSDBwR2+QmFZImS6AXJO23cZPlO4R7TP7sYDA2MZauM1b2
+	68fXNqPlL717Rn0CPvvpqF5SHxxCz3znnipSFJAGcrZXbFtO43AVAjcfJmxp3/0ACu15nIy9CWt
+	SyeU5GSHzfG59kg0K2pMCXPDF+QgzdOih9lsn2xr9RhrcJbooZvXu2AZ/c3jFIsU6ha0Gn/vIkD
+	i1hQaUw18Ce0MGtkTzD2VFa3pO8lf7ii5epdLKvC004bZqhbARO9qOD0Djhl2sBmOvKQ=
+X-Received: by 2002:a53:cace:0:b0:67b:fe08:465d with SMTP id
+ 956f58d0204a3-67d897c8073mr4619386d50.106.1794920254352; Tue, 17 Nov 2026
+ 04:57:34 -0800 (PST)
+MIME-Version: 1.0
+References: <D677E0B0-6990-46F8-94AC-F10783BFBBB0@northmen.org>
+In-Reply-To: <D677E0B0-6990-46F8-94AC-F10783BFBBB0@northmen.org>
+From: Michael Bakker <mbakker@northmen.org>
+Date: Tue, 17 Nov 2026 07:57:07 -0500
+X-Gm-Features: Aa3M54qurrbeEyXsQjtvG3sHBM3VA7XfDMSMULbbc_jbW7iUYIGFJzqiFNpM8Uo
+Message-ID: <CAAufpMLkF5zr5118w5DqQQxmpqv8CoYeE+TSVC7H1kP7pFR2Bg@mail.gmail.com>
+Subject: Re: Soccer Schedule and Stadium use
+To: Jason Younker <jyounker@northmen.org>
+Content-Type: multipart/alternative; boundary="0000000000002946fc06607870d4"
+X-Approved-Sender: true
+
+--0000000000002946fc06607870d4
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Jason,
+I have no issue with hosting Monroe.  I would ideally look at hosting on
+Aug 24th.  This date gives a couple of days' rest for the boys after
+playing in the Boyne Invite.  I also don't have a week 1 game scheduled for
+FB, and I don't know what date we will be playing either JV or Varsity at
+home.  When I get a Week 1 game, I can let you know if it opens other
+dates.
+
+For the Boyne tournament, be sure we watch what we schedule so we don't run
+into the problem we had this past year that same week.  I don't see an
+issue with us hosting games on August 20 and/or August 21
+
+
+
+Yours in Educational Athletics,
+[image: This is Mike Bakker CMAA's card. Their email is
+mbakker@northmen.org. Their phone number is +1 231 348 2104.]
+<https://hihello.com/p/ba765031-cdd0-4537-9538-77d0b57eca03?referer=3Demail=
+_signature&source=3Dmanual>
+
+
+
+On Mon, Nov 16, 2026 at 7:31=E2=80=AFPM Jason Younker <jyounker@northmen.or=
+g> wrote:
+
+> Hey Mike!
+>
+> I hope things are going well for you.
+>
+> So a couple of things came up this evening. First, Ian Cooke from Monroe
+> HS reached out to see if we wanted to play a game the week of Aug. 23-27,
+> ideally on Tuesday, Wednesday or Thursday. Is there any issue if we
+> schedule a game for one of those nights?
+>
+> The other thing that came up was the Boyne Invitation tournament that
+> Harbor hosts is being moved from Boyne to Harbor this year. They have
+> Ottawa stadium and then a couple of grass fields across the street from t=
+he
+> stadium. What do you think about working something out to host a few
+> evening games at our stadium? Would be a way to bring in some concession
+> money and play a couple home games. I also think there is a draw to play
+> under the lights though I don=E2=80=99t know what the cost is for that so=
+ you might
+> have to educate me on that part of it.
+>
+> Either way, I plan on participating in that tournament. It is currently
+> scheduled form August 20-21 and we will likely play 2-5 games (though it
+> will only amount to 2 games total, for season game count purposes).
+>
+> Let me know what you think.
+>
+> Thanks Mike.
+>
+> Jason
+
+--0000000000002946fc06607870d4
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div>Jason,=C2=A0<br></div><div>I have no issue with hosti=
+ng Monroe.=C2=A0 I would ideally look at hosting on Aug 24th.=C2=A0 This da=
+te gives a couple of days&#39; rest for the boys after playing in the Boyne=
+ Invite.=C2=A0 I also don&#39;t have a week 1 game scheduled for FB, and I =
+don&#39;t know what date we will be playing either JV or Varsity at home.=
+=C2=A0 When I get a Week 1 game, I can let you know if it opens other dates=
+.=C2=A0</div><div><br></div><div>For the Boyne tournament, be sure we watch=
+ what we schedule so we don&#39;t run into the problem we had this past yea=
+r that same week.=C2=A0 I don&#39;t see an issue with us hosting games on A=
+ugust 20 and/or August 21</div><div><br></div><div><div dir=3D"ltr" class=
+=3D"gmail_signature" data-smartmail=3D"gmail_signature"><div dir=3D"ltr"><d=
+iv><br></div><div><br></div><div>Yours in Educational Athletics,=C2=A0</div=
+><div><a href=3D"https://hihello.com/p/ba765031-cdd0-4537-9538-77d0b57eca03=
+?referer=3Demail_signature&amp;source=3Dmanual" rel=3D"noopener" style=3D"d=
+isplay:inline-block" target=3D"_blank"><img alt=3D"This is Mike Bakker CMAA=
+&#39;s card. Their email is mbakker@northmen.org. Their phone number is +1 =
+231 348 2104." src=3D"https://cdn.hihello.me/cards/ba765031-cdd0-4537-9538-=
+77d0b57eca03/A5O3EMzdE8P13QTyyULuiQYlzAe2/signature_qrcode.png?generated=3D=
+1781438849485" width=3D"360" style=3D"display:inline-block;min-height:100px=
+"></a></div><div><br></div></div></div></div><br></div><br><div class=3D"gm=
+ail_quote gmail_quote_container"><div dir=3D"ltr" class=3D"gmail_attr">On M=
+on, Nov 16, 2026 at 7:31=E2=80=AFPM Jason Younker &lt;<a href=3D"mailto:jyo=
+unker@northmen.org">jyounker@northmen.org</a>&gt; wrote:<br></div><blockquo=
+te class=3D"gmail_quote" style=3D"margin:0px 0px 0px 0.8ex;border-left:1px =
+solid rgb(204,204,204);padding-left:1ex">Hey Mike!<br>
+<br>
+I hope things are going well for you.<br>
+<br>
+So a couple of things came up this evening. First, Ian Cooke from Monroe HS=
+ reached out to see if we wanted to play a game the week of Aug. 23-27, ide=
+ally on Tuesday, Wednesday or Thursday. Is there any issue if we schedule a=
+ game for one of those nights?<br>
+<br>
+The other thing that came up was the Boyne Invitation tournament that Harbo=
+r hosts is being moved from Boyne to Harbor this year. They have Ottawa sta=
+dium and then a couple of grass fields across the street from the stadium. =
+What do you think about working something out to host a few evening games a=
+t our stadium? Would be a way to bring in some concession money and play a =
+couple home games. I also think there is a draw to play under the lights th=
+ough I don=E2=80=99t know what the cost is for that so you might have to ed=
+ucate me on that part of it.<br>
+<br>
+Either way, I plan on participating in that tournament. It is currently sch=
+eduled form August 20-21 and we will likely play 2-5 games (though it will =
+only amount to 2 games total, for season game count purposes).<br>
+<br>
+Let me know what you think.<br>
+<br>
+Thanks Mike.<br>
+<br>
+Jason </blockquote></div>
+
+--0000000000002946fc06607870d4--

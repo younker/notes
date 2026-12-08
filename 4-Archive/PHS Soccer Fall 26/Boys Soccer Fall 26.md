@@ -112,8 +112,11 @@ Built from the @PetoskeyNorthmenSoccer Venmo statements for Sep and Oct 2026, pl
 - [[Offseason Opportunities]] — winter/spring tryouts and training fliers (PYSA Premier, Midwest United North)
 - [[Season Board - 24x36.pdf]] — 2026 season by the numbers, print at 24x36 (supersedes the 36x48 draft)
 - [[Notes for Next Season]] — carry-forward notes for Fall 27
+- [[Boys Soccer Fall 27]] - next season's project hub (2027 schedule, season plan, handoff)
 - [[Season Stats]] — goals, assists, game log and leaders (from the stats spreadsheet)
 - [[All-District Nomination Prep]] — BNC and District 17 team records, Petoskey results and scorers vs each
 - [[All-District Nominations]] — ranked nominees by position for the District 17 meeting
 - [[Defense Case]] — goals-against splits vs District 17 teams, GK and back-line argument
+- [[Equipment Checklist - Printable.pdf]] - per-player check boxes for home, away, shorts, bag, warmup top and bottom
+- [[BNC All-Conference Nominations]] - 6 picks with BNC-only bios, due to carmienja@tcaps.net 2026-10-31
 - [[2026-10-25 District 17 Awards Meeting]] — First Team: Stradling, Cotant-Harrington, O'Donnell, McLintock, Attie; HM: Wong, N. Corey, Melvin

@@ -1,0 +1,397 @@
+From coachcooke66@gmail.com Tue Nov 17 01:07:58 2026
+Delivered-To: jyounker@northmen.org
+Received: by 2002:a05:622a:8602:20b0:555:4d31:6691 with SMTP id ma2-n2csp4270635qtb;
+        Mon, 16 Nov 2026 17:07:58 -0800 (PST)
+X-Received: by 2002:a17:906:a2c2:b0:c29:4634:5c8f with SMTP id a640c23a62f3a-c5095dd7237mr1010363666b.0.1794877678402;
+        Mon, 16 Nov 2026 17:07:58 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1794877678; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=OG8SBAsRWgPBsikEGZAqhsD+3dVlA9lp0NjMC1XhOvyI5uTflbHDOZ2m+UbbKykIXg
+         r04TBGzI+1xyyLh6ylpLR6vekWtC4QtAOkStxuLiKIHVGvRAsu9KLGYs0KNY/VO2iDoG
+         +OiF0NWEGPckWkQVh8Zt6eZrUTjga7F4V1Bw0zQLwFqLRV2fFKLLz51uaAsFyyN2x75J
+         7pj6u6Y3UaqDbRUmubPa1+R89FyzsoLTvpUDDVWccBsmO3VhYWqEC1knMEy78l6NS3DM
+         s5Mln8zopILACNPfSuzrRDjlYvlat04FOLxNdMC8xNA9vE8T3XVqmFC4GZf4yrmVnCij
+         oaUg==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=LikAM/hMwiuUl3iKu4m9j5Hu1yGLznblmqeG9SUtW30=;
+        fh=x9JWbIs2OXuf38cLrBdbO409JbXB46rFIOYmL67IRpk=;
+        b=mOa83+PuVx9EyYYKhW3fe6m+kuM0RrubAhekUoNySRJBujZXt8etsr5UawydhkKt9N
+         QRfuuJW2Od9xrGggGc0mhgRLEtigERHUrMwzw3NlbeV/LgSrcLMjAXyMm5DhnqwruxCF
+         HRgED0T3yO6zi2jnh5NkkV/jZAUWmqAiJ/BcPdMtQyAIALwfBiHNJYMlKLX/3cslDaj3
+         VpWL4gjqm1IPSxZIBVQIGGS8o/fmmZv7qiIzb4e2jJtMGmOOzTC352/6RdsZmQGvTjRN
+         WpqDqZK2+iEh5ugLMMSvxk05FwfJ2JoGYtMqm6wUnbtUCTdRmxiCwNm+19SdWz4CRoDp
+         ybKA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=fHYehVBg;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=coachcooke66@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=neutral header.i=@northmen.org
+Return-Path: <coachcooke66@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id a640c23a62f3a-c50f322ac44sor41587366b.2.2026.11.16.17.07.58
+        for <jyounker@northmen.org>
+        (Google Transport Security);
+        Mon, 16 Nov 2026 17:07:58 -0800 (PST)
+Received-SPF: pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=fHYehVBg;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=coachcooke66@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=neutral header.i=@northmen.org
+ARC-Seal: i=1; a=rsa-sha256; t=1794877678; cv=none;
+        d=google.com; s=arc-20260327;
+        b=eDLKkbJXS9JKvGAGNN81JOMVy2AlcbyNzFCxOdzeDtpP2N59qCoStdqUZcCVTnvq/x
+         rPB9llKVHVWfwQeeVB9QzAdseg26U/dVF0/fV54e9vjMgfW7DiVd8rpNsZ6YIUHseaGK
+         NzBRF0F2xd44NIn1E4kJlUPXndLDrxv40rhyrwnzKynP2f5LtGidOn/BJNIfp7P+H72Z
+         RScy78G7E0h04fJTGRAgdna9Lt8dseFo+JVH+XyrOX/XDhGgTT1SU55Q2CNTJKOv0J6l
+         GFH2+5iIy3vb2V5FvsfKZ1QOlUbKzSVGBBI5rt+1aPw+tQ8aIy+Muczzo/V7lokbzOSC
+         B1nA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=LikAM/hMwiuUl3iKu4m9j5Hu1yGLznblmqeG9SUtW30=;
+        fh=x9JWbIs2OXuf38cLrBdbO409JbXB46rFIOYmL67IRpk=;
+        b=FqtNlSW7V4eNm4zmupxu7boSIBNltoUbIpBxPBselCR+HqWybuGrsiQgawUGnAgtDL
+         OEgmJ+LGzIJGIelLI0U04TKpwZNvKYzMwF/NXg7oMFjdxVgPaexjhAb3g/yzBBWABq6r
+         kpF/rgBM92pesmhgBaRTebJxmq+VTBGtCszvXFun+GL/3iwsLAOrB47vEDfZftPDd9oM
+         KIu4MoLyHIiXFgKkzMyGvrEbrIF9foDlORGnbcTbbPcpft4nu9MEZ1EsYW4QZGJgnVPK
+         hxMX0jG/W8wdk0U+MFmgaEDffem8ihf1Z27BgcG0HHEVmI1n7jO0+gbmSICWvj1oPy0k
+         rNSA==;
+        darn=northmen.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1794877678; x=1795482478; darn=northmen.org;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=LikAM/hMwiuUl3iKu4m9j5Hu1yGLznblmqeG9SUtW30=;
+        b=fHYehVBg56XxA3X6y/ADP/vB4fs8p7SHKE7PiWplNYQaQ1scmucu6vWJHXqdNmOQVy
+         fz3ShGviDx2tNPhY0DdoChtfK4d1pMrD60ioZVn622xRpRCTWNgYhn94QEI9mTtHrKqM
+         LQebStU7/ZTJbfYTePCGEqSto2utoH3U17YLdHwcoj4yETpwsOr1eJMqZL0WyA14R3lq
+         J8Is+3YUOnzBVuWlFUtiRNOH+7qhCRmGJZut4SvqXC0jz1ITpEqf5l/hRML/JRpGO0a8
+         Yk7j98xe+OOLNY+sM/mKAsBnOsn/hc4bzz4OnPNP2binrxExE3+kCzblR3qv2Q4vW8Et
+         lAWg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1794877678; x=1795482478;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=LikAM/hMwiuUl3iKu4m9j5Hu1yGLznblmqeG9SUtW30=;
+        b=KWkp05TFsmEdR58rRfzjAgFpFb8aEHxznEerVVysIMY7GPPfyJgVMIXtNe8FwXFZJx
+         4a7HAhhdIHCVJ2t7RzSGHPJR6Q2L64/JqYJNyx5FfLEwYaCAAr9iwcr4PCsh0H/OBC/1
+         H1CpeBU5UCTzE/q3esDSiGzjj6L5kGJf94gxfcqPDIilFQjCC2yv8lxurSfLiw34osEZ
+         gK5ZZZ6EXkkYl+cAy5G1HCmTGw6jK5NIsNl3HM8ChoMWgLbJK1BdW6xlZaDu+DaYQ7Zg
+         rkJ6KiyqGHKFQpUR9BRM74TQZhoVbecth7bSeX6eK6YRSKjBkW+zdVy7fCFEcaXXfPrn
+         jj4A==
+X-Gm-Message-State: APuU4Z9trcU20kLDNf+GuvrbNbv7k8tpNWU3bLfvGZjxW+9nV4fHoTt/
+	dZYb3uT0XdMJIACtKlsfFh0g6Ai4zvvGr46Emn3FgLvnY34er81zjhEOpy/Rc+l+ot9NW/7qXq2
+	BvuqDuAjZZIxWpdv9zz1ercWiEcFnhbG4lw==
+X-Gm-Gg: AYBFou00gwIRE4ytM5oghdHfqrB1WYzrQAsC7ug2MMAo4M8xusuVFiduWsd01LeSYwk
+	otJydFW1W7orzF13BR/qZGLApm08SFt0h2Ld+o0s2Kv4Flcq6wbvtSx8gTvthwfIuROd9m698tT
+	WBUTCmEV4W3tbEIx7vfmtGBSEO7LiiROstW2JGpqUz8uZUw23a5+dRkF+1TRhlxOHChuy4b2gXj
+	3L2eOy6vTA+RhjO6cnAB1nyQX4eeRmWFK23p5Tysl7h0KY6YxZjE6mrfWy4uvuYBTjxwR01/gsu
+	993z3gmTpNNtUB4221it9gdn30Q+tNknVEAfOqXlMbMqd9zV4sHSvc189sRPIzXlEhR2JbroHhT
+	6Mjp1v+w1MYN0+T/UU5gtJrQRSM/JmdcNDkghbqsLvJNjuiH72sN3xSI5/YJu5KcdnVxaUTV0wO
+	Rv4+pwwurVAOdOKkK1ziweiCo=
+X-Received: by 2002:a17:907:2d13:b0:c26:1cfd:4244 with SMTP id
+ a640c23a62f3a-c50f34ecaeemr92184466b.11.1794877677737; Mon, 16 Nov 2026
+ 17:07:57 -0800 (PST)
+MIME-Version: 1.0
+References: <CABoNmVLZKn3SbhuxwNUJ-52zMkG0KjR5p=1mdZXRCqswSN=5Ng@mail.gmail.com>
+ <2480DA73-244E-4D17-AE5C-B96BDAA45DFE@northmen.org>
+In-Reply-To: <2480DA73-244E-4D17-AE5C-B96BDAA45DFE@northmen.org>
+From: Ian Cooke <coachcooke66@gmail.com>
+Date: Mon, 16 Nov 2026 20:07:46 -0500
+X-Gm-Features: AclHuK_3UeuK0X3Jr5lfhpUW_zFLmQpvJLCrfzUoz3rz4MwLdRNJUGlYzW8zTXQ
+Message-ID: <CABoNmVKWkSO_RMN2Th4WQnNhkb12NhcxDh1VznTujfa=DswUaw@mail.gmail.com>
+Subject: Re: 2027 schedule
+To: Jason Younker <jyounker@northmen.org>
+Content-Type: multipart/alternative; boundary="0000000000006599a006606e865c"
+X-Gm-Spam: 0
+X-Gm-Phishy: 0
+
+--0000000000006599a006606e865c
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Thanks Jason,
+We stayed at Lake Louise near Boyne.
+Kids had a blast kayaking and hanging out on the basketball court camp
+fires in the evening etc etc.
+Our league got reconfigured and we have to play around a robin day on
+August 21.
+Just let me know in due course and I'll confirm with the camp.
+Cheers
+Ian
+
+On Mon, Nov 16, 2026 at 7:22=E2=80=AFPM Jason Younker <jyounker@northmen.or=
+g> wrote:
+
+> Hey Ian,
+>
+> Yeah, that all sounds great! I=E2=80=99m up for it so let me do a little =
+leg work
+> on this side and see about those dates. We haven=E2=80=99t started our sc=
+heduling
+> in earnest yet so I=E2=80=99ll get back to you in the next couple of days=
+.
+>
+> You mentioned  a camp up here; where did you all stay?
+>
+> Thanks for reaching out Ian. Talk soon.
+>
+> Jason Younker
+> 206.795.4418 <(206)%20795-4418>
+> Petoskey High School Varsity Soccer Coach
+>
+>
+> On Nov 16, 2026, at 6:13=E2=80=AFPM, Ian Cooke <coachcooke66@gmail.com> w=
+rote:
+>
+> Hello Jason,
+>
+> Monroe HS  attended the Boyne tournament last year but are unable to do s=
+o
+> this year because our new conference schedule has us playing a tournament
+> on the weekend of Aug 21
+>
+>   Our boys really enjoyed the team bonding aspect of staying at the camp
+> up north and we would like to repeat that. I am looking into the
+> possibility of returning north midweek to play two games on consecutive
+> nights.
+>
+>  Would Petoskey HS be interested in playing us? We are a D1 school with a
+> 6-16-1 record for 2026 and we graduated 9 seniors so a newish team.
+>
+> I have already tentatively agreed a date with Jeff Suffolk at Harbor
+> Springs for that week of August 23-27. Ideally the games would be on
+> Tue/Wed orThur evening.
+>
+> Please let me know if this is a possibility?
+>
+> Ian Cooke
+> Boys Varsity Soccer Coach
+> Monroe High School
+>
+> 734 652 2357 <(734)%20652-2357>
+>
+>
+>
+
+--0000000000006599a006606e865c
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">Thanks Jason,<div>We stayed at Lake Louise near Boyne.</di=
+v><div>Kids had a blast=C2=A0kayaking and hanging out on the basketball cou=
+rt camp fires in the evening etc etc.=C2=A0</div><div>Our league got reconf=
+igured and we have to play around a robin day on August 21.</div><div>Just =
+let me know in due course and I&#39;ll confirm=C2=A0with the camp.</div><di=
+v>Cheers</div><div>Ian</div></div><br><div class=3D"gmail_quote gmail_quote=
+_container"><div dir=3D"ltr" class=3D"gmail_attr">On Mon, Nov 16, 2026 at 7=
+:22=E2=80=AFPM Jason Younker &lt;<a href=3D"mailto:jyounker@northmen.org">j=
+younker@northmen.org</a>&gt; wrote:<br></div><blockquote class=3D"gmail_quo=
+te" style=3D"margin:0px 0px 0px 0.8ex;border-left:1px solid rgb(204,204,204=
+);padding-left:1ex"><div>Hey Ian,<div><br></div><div>Yeah, that all sounds =
+great! I=E2=80=99m up for it so let me do a little leg work on this side an=
+d see about those dates. We haven=E2=80=99t started our scheduling in earne=
+st yet so I=E2=80=99ll get back to you in the next couple of days.</div><di=
+v><div></div></div><div><br></div><div>You mentioned =C2=A0a camp up here; =
+where did you all stay?</div><div><br></div><div><div><div>Thanks for reach=
+ing out Ian. Talk soon.<br><br>Jason Younker</div><div><a href=3D"tel:(206)=
+%20795-4418" value=3D"+12067954418" target=3D"_blank">206.795.4418</a><br>P=
+etoskey High School Varsity Soccer=C2=A0Coach</div>
+</div>
+<div><br></div><div><br><blockquote type=3D"cite"><div>On Nov 16, 2026, at =
+6:13=E2=80=AFPM, Ian Cooke &lt;<a href=3D"mailto:coachcooke66@gmail.com" ta=
+rget=3D"_blank">coachcooke66@gmail.com</a>&gt; wrote:</div><br><div><div di=
+r=3D"ltr"><div dir=3D"ltr">Hello Jason,<div><br></div><div>Monroe HS=C2=A0 =
+attended the Boyne tournament last year but are unable to do so this year b=
+ecause our new conference schedule has us playing a tournament on the weeke=
+nd of Aug 21</div><div><br></div><div>=C2=A0 Our boys really=C2=A0enjoyed t=
+he team bonding aspect=C2=A0of staying at the camp up north and we would li=
+ke to repeat that. I am looking into the possibility of returning=C2=A0nort=
+h midweek to play two=C2=A0games on consecutive nights.</div><div><br></div=
+><div>=C2=A0Would Petoskey HS be interested in playing us? We are a D1 scho=
+ol with a 6-16-1 record for 2026 and we graduated 9 seniors so a newish tea=
+m.=C2=A0=C2=A0</div><div><br></div><div>I have already tentatively agreed a=
+ date with Jeff Suffolk at Harbor Springs for that week=C2=A0of August 23-2=
+7. Ideally the games would be on Tue/Wed orThur evening.</div><div><br></di=
+v><div>Please let me know if this is a possibility?</div><div><br></div><di=
+v>Ian Cooke=C2=A0</div><div>Boys Varsity Soccer Coach</div><div><span style=
+=3D"background-color:transparent">Monroe High School</span></div><div><br><=
+/div><div><a href=3D"tel:(734)%20652-2357" value=3D"+17346522357" target=3D=
+"_blank">734 652 2357</a></div><div><br></div></div>
+</div>
+</div></blockquote></div><br></div></div></blockquote></div>
+
+--0000000000006599a006606e865c--
+
+From coachcooke66@gmail.com Mon Nov 16 23:13:26 2026
+Delivered-To: jyounker@northmen.org
+Received: by 2002:a05:622a:8602:20b0:555:4d31:6691 with SMTP id ma2-n2csp4172720qtb;
+        Mon, 16 Nov 2026 15:13:26 -0800 (PST)
+X-Received: by 2002:a05:6402:c50a:20b0:6b1:da27:34cb with SMTP id 4fb4d7f45d1cf-6b7c0bd207dmr8888468a12.2.1794870806777;
+        Mon, 16 Nov 2026 15:13:26 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1794870806; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=dHaqPdFU01+OX9aczHbQdYi5fKhX9i/KufhSTwb1RPM3YRzPZkEb8nMR6Vo6hJhNqi
+         kDrSjNDhKYWiN7zJazrVtiAXy3QhPGeX2/X6bM7u0bkNxbCUUgjW9xQcwlYrzkzw8FWv
+         /O0waGGAqZ5vLDMrk/PphSXgRfU9Z69Xux9k+MrBjsOcEmfDma0OjL/bB1OPsHbqdpds
+         gpxKnSuj08fluApCaICmZSyUt72AWHelmjILJeqCgok1bWgM/8NM/R56fQSmQ2o2+CIE
+         Q3h8ViCAaXqkOpXldnQDpZXLxfJZ1FKe/nVWzzksIuxi4ShKg8i+Tq5il67SnDETMFyI
+         BOAQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=jDXabfGfaaN2iU3xoXegwJHs8JJX2PbEur8aa47WWb8=;
+        fh=kMJ/4bLbLZHcvlTQyaJxhAGjZyLF1unVjz/yrpam5y8=;
+        b=EpCd9DTr6G/gcbfrByRh4b0OO2FhLd8xtwZ2LCUBqU9OPJpQLqrAxKgotf7H73wNNo
+         lxRWvrHr/yx6Y3Waw1RDWdcGr2+ZstD3Ww0LUVGgUi9YrKlD3sDRrgsaxcuiCQXs8hEK
+         diF2w/y/gsAysWwLJVZcGZ4X0cqSUSRqcZ2X2iX9toPL4PkEHGKfaSi12Y3SuzuiTUiv
+         OVK2JcfjxBknvK6NePfHbUvcljs7wwr9LZJxqD++Db885Csv7EeCixwZCL7P7oheKAa+
+         TbNXLVm9q+rld8yZi54l4BTcBfEstD80AjiUlcaGB5brkoePplrKIX1hyvA61mF4I+xn
+         tiWA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=kCkKkSQr;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=coachcooke66@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=neutral header.i=@northmen.org
+Return-Path: <coachcooke66@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 4fb4d7f45d1cf-6b7c2353101sor3340676a12.7.2026.11.16.15.13.26
+        for <jyounker@northmen.org>
+        (Google Transport Security);
+        Mon, 16 Nov 2026 15:13:26 -0800 (PST)
+Received-SPF: pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=kCkKkSQr;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of coachcooke66@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=coachcooke66@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=neutral header.i=@northmen.org
+ARC-Seal: i=1; a=rsa-sha256; t=1794870806; cv=none;
+        d=google.com; s=arc-20260327;
+        b=IWEGJSCcDZT1uGuS/6oI9Hpofqve9IDECkBz3dmaKAf8wRa1A2ylLbmdeaINaIDuq/
+         bIarHDduWQ2AbwUVf578nZ9YD3nko1dAXB+ExMcfu66s+hQxiVqhOGKN+QVxI1BFAFmf
+         MgLKA7bI2RgXZCxbzWCZvBGDoQq5afUGbFiJUkvk/QbfLNy2EG22WxFuQ4MxEpH6HTxa
+         dLWyrYlvE/KprvU+7/rtI7fyiC1Jg+tLDcXNxRZHP1f+a3y5gyfBm9ASLsd5HVRQ+taX
+         AB6POXY6Jkx37xbJAvvZ16qFGlQs1URsBJIv5L2bQha/C7EdFY3GdEnOdsBgdMJFCqHS
+         V8Cg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=jDXabfGfaaN2iU3xoXegwJHs8JJX2PbEur8aa47WWb8=;
+        fh=kMJ/4bLbLZHcvlTQyaJxhAGjZyLF1unVjz/yrpam5y8=;
+        b=EErgYKctSltBFNAcrjeICiXYza9WZ4L4RZZH2n/pDV2Dv1X6hfjmi/TyCf2eWl2cO2
+         G6JQ9+IWMCOLE3olh3M2fCj8ZKU10BxP1bH9JXfgzPMuzBIg2bpELAyqHXqGEZtsk7gm
+         gy4Jt9KmwvpGqlzO/57DylZILyKkMFWjyZOCpevO/BGnUlCsSdFnw42BE7GW7xcIgO27
+         URPQi8NXWxI7fnKEIr5QOvEcwHOg2peaBEod8y068wKV3nEJsf1ag/XTl67Fa18W731j
+         vrwrjNmmhGChTWUoWX1w5mBUoiVcxTzfEx0YATtYqktGuhmTWLjaHWnpC4JZ+Kr1fAaA
+         O+Mw==;
+        darn=northmen.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1794870806; x=1795475606; darn=northmen.org;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=jDXabfGfaaN2iU3xoXegwJHs8JJX2PbEur8aa47WWb8=;
+        b=kCkKkSQrSl5tH9gD183NppTNJ2cKwg++LXNM+gpclwHgFL1XHStSI4OVe418pn6oX4
+         d2eWwySN/GjSppbtxgp8fFF3smLjSUWc9m6vvra2Lm2usI7Sep7o7KR8VXjD9rsVuO70
+         77xbliV2rcrTVWXW8AFSp8uzPjbqa0KfRKSwAz3FaEUuZfLdNgBtiTxchvZJT26uYuxR
+         KNtcsY/KPFeVcBgb4HtK6aCmytwGD48ekaf6COeZ/w5DJAibRm+6yymRp4heknvk5LKh
+         ns5A1zpsfepDcTMknmY5hxuyDl4QAOa5XpgbmDlIqAD0w4wrbtamiYY5HDtWKN4M6+aM
+         hMbg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1794870806; x=1795475606;
+        h=content-type:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=jDXabfGfaaN2iU3xoXegwJHs8JJX2PbEur8aa47WWb8=;
+        b=quIeKjQ2x3sG9fCfZtpjJSQ2+9jyoeYdCLHp/1efYuxrWkOjb0RlBSLKzwHLL1Hlrn
+         lS88llw5JzkwVnKs9E1Z/Zbjb1WBgypadzo16MUUfb7VzX+KBbKMqeoUIepnQhxw5SxZ
+         EFul4eNVjwdRAYluRTrcdGL6iZgzJpKBZ2ftRUpUYo/vs9yLIb+v4isfmVskNVXGN65J
+         Mv8QOrGM8AecWhAuCtIqvg2jZydeQdLzoavgQNM6s4Pje53A35YBc8nh8NynWYpaOkUC
+         +zw8sg6//iFajgDrbuBW7oOw26U4EDd4V6SNAxAYGf0lDt9B9ZPJ4xF43ASepGY3lzJ4
+         vPZw==
+X-Gm-Message-State: APuU4Z+R4MdGuOxOqjze7fmC3ufPbmvHds4GLELzCTyQoQIqw1NBqbu7
+	xoouNyLwIdU4G60aTzhk4shKW7jy49MH/FNUodzmGaombVuHaavpEeW9LjjKlr0r+NHjCv3Q5nL
+	WnaQQhCNjInr/0LQdFqVj9tSQGXFazB6RBlUc
+X-Gm-Gg: AYBFou2//+KVY024ASE9AJ/ypai2p0sr8kHPwd8WWUK1KPFBj+0Iv+Y9d/8tjfvLv+Z
+	N5tJ7jRt1CZ5t1RbGCC4EdKY4ruTae5U1OEeLeLAAC98mkYf1U2zH9pZfAV67W4/RBtta5mntUJ
+	bLAAerwy8ELBibLhUXXSYRSp2rvUhaN/nav/9lJZk5G7wgS1khbuEztaAb4CHjb9mq+AmU6vZwt
+	whuWJHfqg4P1Y2Mr+YMtgvs+BwISsGa4Jj4ii8TTZygQnKPlV0tcg8zzOl89R0yio5+GYecAFHA
+	TGJf5TeS7o0K+FEgbPulA0hmBN8VwG9X8w5cJIlm2FEQbZE8r0yLRXt6g0UJgvS4xpd9N2l64Ya
+	KpttIHMUCVH0lKzsJF55iYMUnTxpacZOLjQXIhoGGvJXsUvl/t0hXr/UBFwrcT0MHKQ56
+X-Received: by 2002:a05:6402:280e:b0:6b1:e097:559f with SMTP id
+ 4fb4d7f45d1cf-6b7c0c173ebmr7785080a12.18.1794870806103; Mon, 16 Nov 2026
+ 15:13:26 -0800 (PST)
+MIME-Version: 1.0
+From: Ian Cooke <coachcooke66@gmail.com>
+Date: Mon, 16 Nov 2026 18:13:15 -0500
+X-Gm-Features: AclHuK8XxOzlp3v91W3YG0XX-oH0iQlIZvzedp4G_HRgSVtxh0Bq53y4LzViIi8
+Message-ID: <CABoNmVLZKn3SbhuxwNUJ-52zMkG0KjR5p=1mdZXRCqswSN=5Ng@mail.gmail.com>
+Subject: 2027 schedule
+To: jyounker@northmen.org
+Content-Type: multipart/alternative; boundary="000000000000d0cae806606cec81"
+X-Gm-Spam: 0
+X-Gm-Phishy: 0
+
+--000000000000d0cae806606cec81
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Jason,
+
+Monroe HS  attended the Boyne tournament last year but are unable to do so
+this year because our new conference schedule has us playing a tournament
+on the weekend of Aug 21
+
+  Our boys really enjoyed the team bonding aspect of staying at the camp up
+north and we would like to repeat that. I am looking into the possibility
+of returning north midweek to play two games on consecutive nights.
+
+ Would Petoskey HS be interested in playing us? We are a D1 school with a
+6-16-1 record for 2026 and we graduated 9 seniors so a newish team.
+
+I have already tentatively agreed a date with Jeff Suffolk at Harbor
+Springs for that week of August 23-27. Ideally the games would be on
+Tue/Wed orThur evening.
+
+Please let me know if this is a possibility?
+
+Ian Cooke
+Boys Varsity Soccer Coach
+Monroe High School
+
+734 652 2357 <(734)%20652-2357>
+
+--000000000000d0cae806606cec81
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div dir=3D"ltr">Hello Jason,<div><br></div><div>Monroe HS=
+=C2=A0 attended the Boyne tournament last year but are unable to do so this=
+ year because our new conference schedule has us playing a tournament on th=
+e weekend of Aug 21</div><div><br></div><div>=C2=A0 Our boys really=C2=A0en=
+joyed the team bonding aspect=C2=A0of staying at the camp up north and we w=
+ould like to repeat that. I am looking into the possibility of returning=C2=
+=A0north midweek to play two=C2=A0games on consecutive nights.</div><div><b=
+r></div><div>=C2=A0Would Petoskey HS be interested in playing us? We are a =
+D1 school with a 6-16-1 record for 2026 and we graduated 9 seniors so a new=
+ish team.=C2=A0=C2=A0</div><div><br></div><div>I have already tentatively a=
+greed a date with Jeff Suffolk at Harbor Springs for that week=C2=A0of Augu=
+st 23-27. Ideally the games would be on Tue/Wed orThur evening.</div><div><=
+br></div><div>Please let me know if this is a possibility?</div><div><br></=
+div><div>Ian Cooke=C2=A0</div><div>Boys Varsity Soccer Coach</div><div><spa=
+n style=3D"background-color:transparent">Monroe High School</span></div><di=
+v><br></div><div><a href=3D"tel:(734)%20652-2357" value=3D"+17346522357" ta=
+rget=3D"_blank">734 652 2357</a></div><div><br></div></div>
+</div>
+
+--000000000000d0cae806606cec81--
+

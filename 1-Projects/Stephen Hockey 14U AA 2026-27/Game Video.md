@@ -27,6 +27,22 @@ Path: `~/projects/helios/helios-data/video/2026-09-27/`
 
 Path: `~/projects/helios/helios-data/video/2026-10-24/`
 
+## 2026-10-30 - Big Bear Arena, Olympic Rink
+
+| Game (Helios) | Rink | Clips |
+|---|---|---|
+| 5:40 PM (session 725836) | Olympic Rink | `Big_Bear_Arena_Olympic_Rink_2026-10-30T173526.mp4`, `T175956`, `T182956` |
+
+Path: `~/projects/helios/helios-data/video/2026-10-30/`
+
+## 2026-10-31 - Big Bear Arena, Olympic Rink
+
+| Game (Helios) | Rink | Clips |
+|---|---|---|
+| 9:41 AM (session 726988) | Olympic Rink | `Big_Bear_Arena_Olympic_Rink_2026-10-31T093713.mp4`, `T095959`, `T102959` |
+
+Path: `~/projects/helios/helios-data/video/2026-10-31/`
+
 ## Related
 
 - [[Stephen Younker]]

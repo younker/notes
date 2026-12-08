@@ -32,6 +32,7 @@ tags: [soccer/phs/coach]
 - Introduced a midnight practice tradition.
 - ~$2k earmarked for uniforms/warmup jerseys - coordinate with him.
 - Suggested Chris for middle-school outreach handoff (with [[Eric Liebler]]).
+- 2026-12-08: offered offseason advice. Weekly open gym worked best, track attendance, use the turfed weight room, and run a youth clinic night with PYSA. See [[Offseason Plan]].
 
 ## Related
 

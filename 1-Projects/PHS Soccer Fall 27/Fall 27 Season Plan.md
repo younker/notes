@@ -8,7 +8,7 @@ tags: [soccer/phs, plan, next-season]
 
 # Fall 27 Season Plan
 
-Master list of what has to happen for Fall 27, by month, plus the plan to mine Fall 26 email for anything missing. Philosophy notes stay in [[Notes for Next Season]]. Context: [[Program Context]], [[Boys Soccer Fall 26]], [[Official PHS Soccer Schedule]].
+Master list of what has to happen for Fall 27, by month, plus the plan to mine Fall 26 email for anything missing. Philosophy notes stay in [[Notes for Next Season]]. Hub: [[Boys Soccer Fall 27]]. Context: [[Program Context]], [[Boys Soccer Fall 26]], [[Official PHS Soccer Schedule]].
 
 [[Jenni Attie]] is not helping in Fall 27. Every item she owned is tagged `#jenni-gap` and needs a new owner.
 
@@ -22,6 +22,10 @@ Master list of what has to happen for Fall 27, by month, plus the plan to mine F
 
 ## Winter (Nov - Feb)
 
+- [ ] Get neck bands for the BNC first team medals we received #soccer/phs
+- [ ] Schedule winter practices (see [[Offseason Plan]]) #soccer/phs
+- [ ] Get jersey quotes from BSN ([[Chris Madill]]), Carter's and [[Cynthia Lamberson]] (see [[Jersey Plan]]) ⏫
+- [ ] Start weekly offseason gym sessions with attendance tracking; consider a weight room youth clinic night with PYSA (see [[Offseason Plan]])
 - [ ] Meet [[Anna Dunn]] about fundraising: review 2026 income (sponsors, Hat Trick tiers, merch, concessions, Academy night, umbrellas, banquet) and pick 2027 fundraisers. Target a calendar by March
 - [ ] Re-sign 2026 sponsors (Alcona, PCHA, Breezeswept, Northern Periodontics, others in the expenses sheet) and collect logos early `#jenni-gap`
 - [ ] Huddle/Veo: confirm annual cost and split with girls' team via [[Mike Bakker]]; get our own Veo access instead of borrowing PYSA's `#jenni-gap`

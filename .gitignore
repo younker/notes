@@ -1,3 +1,14 @@
 .DS_Store
 *.mp4
 *.MP4
+
+# Large images (>10 MB)
+4-Archive/PHS Soccer Fall 26/photos/bnc/ashton-2.jpg
+4-Archive/PHS Soccer Fall 26/photos/bnc/noah-2.jpg
+
+# Signature images (private)
+3-Resources/Reference/Signature/
+
+# Large poster exports (>5 MB)
+4-Archive/PHS Soccer Fall 26/2026 All-Conference and All-District Honors - Poster.pdf
+4-Archive/PHS Soccer Fall 26/2026 All-Conference and All-District Honors - Poster.png

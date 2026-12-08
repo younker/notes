@@ -1,0 +1,479 @@
+Delivered-To: jyounker@northmen.org
+Received: by 2002:a05:622a:4e87:b0:555:4d31:6691 with SMTP id dj7csp15611824qtb;
+        Wed, 2 Dec 2026 12:34:27 -0800 (PST)
+X-Received: by 2002:a05:690e:168b:b0:67d:daef:a7d5 with SMTP id 956f58d0204a3-67ecd031175mr278740d50.3.1796243667192;
+        Wed, 02 Dec 2026 12:34:27 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1796243667; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=O1Xf2LFCuro3HGbdkv9ie5GS9Fp2ZvlN1gpsCAVjIxQwuW7Tx+dFtlgBOs/Fyxn6V6
+         B/8sraO1uNpBzFuanJntjmKsnKeuSepcNiGYpxK2WnlWu82fGru+WJm8cj2JDqAYkQCP
+         3hu+7DfrTLictaY8KWr2uJu6jOk72EdUtyCAWMOQrcd+71kOAHYVovVlnY3g+O3UAqPR
+         ZRVqWVlH7co5rLwFw2IzgkYHB2jwC3ALokAbt1fdi51nPKGslcgfAcCYUl24/NYJ/YIQ
+         bg/nW6k8JGGA0nU8/V7Xrd/cBIheCJyyzCVTVTTBhrJp0r/WpMYKkPbC9OJU4MXtf+hm
+         de5A==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=WaYLJDg/Rn/7omtuHqzAxBwlpL38dkjflXWBRjFrfhs=;
+        fh=Bdy7JIYljaKC6zCvPRLJ5PcNd7VatDtc0ZJf/oxq/lI=;
+        b=FRArWe1LulC7AJeuzRFo+aNHemvtNvWt9OPSvYN6DH+hzHq00D5/8NnMX630Ew+nKj
+         EN32kzwt2N9ouQoI8fqOHBrtgcEcymhcpEC9iJn1Bd9qQKejNU5EDBFX2rnf66cOyU+z
+         un7Aem7iduErfFPRgf/dChAibV+Zof0Jv00OZYThbKeG2I2v4xEe6+oJ+0WRQzGwepEx
+         rQYSe4bJNq2/San52eXyIFMFySxmAj+CfXrPxRks+IvUkc1H8yO09esybQUHG5wTg8yE
+         MMWNV1yO9rit+X+bgpMY2OwyRvdkIs0ZWdePC/V+TsFKk0LiX9EGMAWi0hP9U8It8Ge1
+         2gAg==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@northmen.org header.s=google header.b=KbhL+wyi;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=mbakker@northmen.org;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=northmen.org;
+       dara=neutral header.i=@northmen.org
+Return-Path: <mbakker@northmen.org>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 956f58d0204a3-67df3af7e32sor38258012d50.0.2026.12.02.12.34.27
+        for <jyounker@northmen.org>
+        (Google Transport Security);
+        Wed, 02 Dec 2026 12:34:27 -0800 (PST)
+Received-SPF: pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@northmen.org header.s=google header.b=KbhL+wyi;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of mbakker@northmen.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=mbakker@northmen.org;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=northmen.org;
+       dara=neutral header.i=@northmen.org
+ARC-Seal: i=1; a=rsa-sha256; t=1796243667; cv=none;
+        d=google.com; s=arc-20260327;
+        b=ZjFMbaTtDbNPMigzcW1B03wT+N2M+xAYiTIDvkUTTgGR26w4ROOf+7xzIYRNU8c+1/
+         5gRF6ONXLd/veeqaPmWXzPU4YwLII6ZnWUqUaztZzkRjhkqB4KrvwoskuZBrQ5SZTHTw
+         26IGzJtx3gXq2vJjF6i2G826i/ry7Ick8C0IBQSQKq3Them8ry5XUmc5prEfCe1Ojki2
+         ipTeuKFDiCoohf/4LG2PE6ozRuTJf49Y9baNKLVqmKXMbNcBIZTU6/lkJfJwXL6mwWNx
+         EorJ9xqN+hI7o0SwwLxORJ1Q2HI5ZmHWOwT7B6agm5ZA2aExaIGvbA5eze04qZt4fW4I
+         n6Kw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=WaYLJDg/Rn/7omtuHqzAxBwlpL38dkjflXWBRjFrfhs=;
+        fh=Bdy7JIYljaKC6zCvPRLJ5PcNd7VatDtc0ZJf/oxq/lI=;
+        b=IW+RhETOr7vRK+m6RSVJxz1sEpy3XE3q3+n9Ivjb10y89kRRPfEbaHNPG88Uh+pX9f
+         9ol3Qqs+r/xgjpVxd1lr/gKE3cqjFipcNtYI2gveWxDcHuTXuxVAZEruAiM5QxlwvwRG
+         b5vJf3BgKn6DNOzVdrhUfDEe2gBt7zW5lNkufusSx7nZtTdNfV/th26kFSgbQqr//SRh
+         Y8CXQ7tFxt+pCcQ8MTMDrK1007XYKr9QtZDbKX5Kg6EV3Nmp2BYUWDOWJEUpaIBj+wV4
+         M9aUccBzvhb5KqaR64tJZ5IzMLAdSyyCmAPNzNc+nLkeMvSDZ+W+XzXSZG6oUe0eWgwZ
+         uTtg==;
+        darn=northmen.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=northmen.org; s=google; t=1796243667; x=1796848467; darn=northmen.org;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=WaYLJDg/Rn/7omtuHqzAxBwlpL38dkjflXWBRjFrfhs=;
+        b=KbhL+wyinwHQqz9NTW7dBb96DQnC+R2FXjEHR8ddzZSMPciQ1Jyq+4qlM0/CTagVTF
+         IvA8ykiYuCKReqcf11mP/mN48dNAph5NHgJM+s8JetjXS/9Ou4ipT7kx2L45oZlwm8Cs
+         /1hIeSflUKCVAWDfMAphzxIpnJbt+6JQZ7poqmMFDaVl3W1TkFDGDv7iKR2gGGntBd9K
+         2JqMvs0VP7w5bckYbqwoWudEHuVawpad5giLBGHTPX7cFCwcfev8Mb4KldgmnRNAHRjP
+         WjYgoDrtLdR6TOgvPPiM5XM0wYjLJEBh00Q/PsEHgG0bLzPG0yrgbvKRK6E3LyWB8JT1
+         RUMQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796243667; x=1796848467;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=WaYLJDg/Rn/7omtuHqzAxBwlpL38dkjflXWBRjFrfhs=;
+        b=r8qeKsxG1A9ia2xfrEoxc/Wl+NnqM0FdUf2suWck0h1pOn3tVvLmuRumzPoTLE4vxM
+         fDHdzjw31MriDMdPWuU3ohmD9kWVnbr14pdirolygsHBwo++W0EwW5Ux4mw3DBOhzFGt
+         1pz3uPcTdvXz340ckFG/Cky/E2LG+ZrezRN3SLEvE4GGTk0mfSkBk7UqnnvFq2IDjhME
+         /oleWN94Uxx19r8bAQvHyLEf2luweuuD1hLHKhiT683OclGdZh21puY4bhFB/pctheR1
+         /jIZu5LAWYob1Kqr9mWHJQQgo8CXQmNZcyknOQWoTSmlP2fae8c4WZYUcog1kuCIiGUI
+         rl6w==
+X-Gm-Message-State: APuU4Z8tcppv7DX2riKwXPjH3ZNyBNSghetSaCDv7mOiaRy73t8tRbJI
+	tWP0CZeKDOGYXTYrBkT0O4IPo2jj/1ETN8gaGrE5F0WDXuPHpRM2ZS0rIu8gqdfyPC3D/9Wcg7F
+	pRF55F3G1zXDW9KFUbVWY9AqX/oMdmj7EKOQ2iXTmfTyftI6KzijxewFbWgCqnkqQkQqvVpmbAB
+	lBdP+vHk5Yl567E0BP9U4he5hoeYzfGqidRDEjtQOR
+X-Gm-Gg: AZFdTZfSa769ovHUel0JobYT+5yY5kfFdnPnB9Sw8+ncBZEvB95dLzfyJLf8yB2FWSQ
+	kqZMhj6ncGRAEhSd1xR/T4RAl7Tx4fjno70+9iZi4zhFc7RgXqfmfd7ydB6c9kE6oRURxTIt0JR
+	ZyOiXLNTme2VtgV7b8SvCVhMr67sT30sFAT93wkxZNuIdEhDo2RxcjkpC8gnT47L/yCK0cMNJox
+	yGX78SWd3tvhFGVfcRPT24jOoVlHFgCwRMLlAKKI3M6S52SMZgLi8Hth1arloq1DAw97Gk+YAxV
+	hRcoFU6CERmkbNbO5mN93eSZ7kAcypBj94gjeMyKCyElxNPKB4aV2N931axqNHqeELndK+JT0Js
+	E7Yo/xQYnVF6y42ZdLz3KWDnG1qpL+fXeS4aSWJFv4rccVKXN2kHkE5Gnu5PZfHGwN/vkfZBBVh
+	uiOmmH6lcni0Q6/WrizqJ9N4s3Og==
+X-Received: by 2002:a05:690e:1383:b0:67d:e7da:4e3 with SMTP id
+ 956f58d0204a3-67e30c8796dmr15217411d50.25.1796243666426; Wed, 02 Dec 2026
+ 12:34:26 -0800 (PST)
+MIME-Version: 1.0
+References: <6qmzoM7JT5uoYZCsz7DaXg@geopod-ismtpd-138> <CAJb6Lp07-MXV6XSKpDsD8RAmhyLEftqGPq7rboJpAuaisuSCcg@mail.gmail.com>
+In-Reply-To: <CAJb6Lp07-MXV6XSKpDsD8RAmhyLEftqGPq7rboJpAuaisuSCcg@mail.gmail.com>
+From: Michael Bakker <mbakker@northmen.org>
+Date: Wed, 2 Dec 2026 15:34:00 -0500
+X-Gm-Features: Aa3M54oaLaTA_0hRdzrGs4Yp_7_KTYE8F2g2TBNA75h2n_F7-Je4c7kL0fM0ihs
+Message-ID: <CAAufpMLUnPm8DaqLDf8-jycrRnd209n7WdvuM7s8Y2ZdgouFwQ@mail.gmail.com>
+Subject: Fwd: Holiday Storm Futsal Tournament - December 19th
+To: Jason Younker <jyounker@northmen.org>, John Lennon <lennon.jp.t@northmen.org>
+Content-Type: multipart/alternative; boundary="000000000000aaee180661ac9181"
+X-Approved-Sender: true
+
+--000000000000aaee180661ac9181
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Jason and John,
+Obviously, you can't be involved in this with more than 4 players in the
+off-season, but would you please pass it along to the PYSA or other soccer
+clubs in the area?
+
+
+Yours in Educational Athletics,
+[image: This is Mike Bakker CMAA's card. Their email is
+mbakker@northmen.org. Their phone number is +1 231 348 2104.]
+<https://hihello.com/p/ba765031-cdd0-4537-9538-77d0b57eca03?referer=3Demail=
+_signature&source=3Dmanual>
+
+
+
+---------- Forwarded message ---------
+From: Janna Deering <DeeringJa@tcaps.net>
+Date: Tue, Dec 1, 2026 at 5:12=E2=80=AFPM
+Subject: Holiday Storm Futsal Tournament - December 19th
+To:
+
+
+Colleagues -
+
+TCAPS & TBAYS Soccer Club host a one day indoor futsal tournament each year
+over Holiday break and we are hoping to get some additional High School
+teams involved this year (open to U19). If you are willing to pass along to
+your soccer coaches, it would be appreciated.
+
+Thank you!
+
+*Janna Deering, CAA*
+*Traverse City Area Public Schools*
+LEAP Director | K-8 Athletic Director
+1776 N. Three Mile Rd. Traverse City, MI 49696
+<https://www.google.com/maps/search/1776+N.+Three+Mile+Rd.+Traverse+City,+M=
+I+49696+Office:+%C2%A0231?entry=3Dgmail&source=3Dg>
+*Office:
+<https://www.google.com/maps/search/1776+N.+Three+Mile+Rd.+Traverse+City,+M=
+I+49696+Office:+%C2%A0231?entry=3Dgmail&source=3Dg>*
+ 231.933.7481 <(231)%20933-7481>
+[image: Traverse City Area Public Schools wordmark]
+
+Follow us on Facebook <https://www.facebook.com/TCAPSLEAP> Twitter
+<https://twitter.com/search?q=3DTCAPSLEAP> Instagram
+<https://www.instagram.com/tcapsleap/>
+
+
+---------- Forwarded message ---------
+From: LEAP Outreach <info@tcaps.net>
+Date: Tue, Dec 1, 2026 at 5:01=E2=80=AFPM
+Subject: Holiday Storm Futsal Tournament - December 19th
+To: <deeringja@tcaps.net>
+
+
+Learning, Enrichment, Activities, & Performance
+
+*TBAYS and TCAPS LEAP have partnered together to bring you a fun *
+
+*Holiday Futsal Tournament over Holiday Break!*
+
+
+
+
+
+*Who: *Boys and Girls Grades Ages U8 - U19
+
+*What: *5 v 5 Futsal Tournament (2 game guarantee)
+
+*Where: *Traverse City East and West Middle School Middle School Gyms
+
+*When: *Saturday, December 19, 2006 @ 9:00 AM
+
+*Registration Deadline:* Sunday, December 13th
+
+
+
+*Holiday Storm Futsal Tournament Registration*
+<https://u345601.ct.sendgrid.net/ls/click?upn=3Du001.RWDS-2BoMiNscCfC2a-2Fn=
+l4qXxhiKo33lDUWVzg9oVhMD21LGyzTGRKm1rfWEcm5zMcMvlpJHhCxXITA0TVDz15rqwiqtR1t=
+Fk5rr9rPk4gVubVsoklS6B7b-2B-2BuGLXgZ9xRbEWW_kPcYY3UZHlt41sd0VfbJbNvUxN4znGu=
+auvqh80JDgfcFCsffiWHHpzO3h-2Fj7HxCRvK2tatl-2FpQxwB-2BS2m4NeT80qgp-2BhXv-2FA=
+Oi484k4XXykUnxFQ7FM3aUDfwuGb5Frc9hE-2FyC6lj0WASzwlatRpkAi849pvmctksji2ZkQlH=
+Y-2BWIcFV-2BrORbD3N1WekcbZpb-2FDeY7ZN4jfUg3NLA51-2BP6qaj4FWYTZahMdriHjgBbOG=
+F3KxXGY7XP8wX9n-2BJyVygT-2FmvEj4vNaqKoo-2Bd-2B7H8r6hAJ1mUe4Qn6Al-2FR-2Fv9VM=
+-3D>
+
+
+
+*If you have questions email **deeringja@tcaps.net* <deeringja@tcaps.net>
+
+
+
+powered by
+
+You're receiving this email on behalf of Learning, Enrichment, Activities,
+& Performance. If you have any questions about how we process data you can
+view our Privacy Policy
+<https://u345601.ct.sendgrid.net/ls/click?upn=3Du001.3bUr3Jj6hEqcIrymqBBc-2=
+F6JOkGRCjCUYqSRsp8WGrlg5P4qIZ4XnQhOtAR1funq1-l15_kPcYY3UZHlt41sd0VfbJbNvUxN=
+4znGuauvqh80JDgfcFCsffiWHHpzO3h-2Fj7HxCRvK2tatl-2FpQxwB-2BS2m4NeT80qgp-2BhX=
+v-2FAOi484k4XXykUnxFQ7FM3aUDfwuGb5Frc9hE-2FyC6lj0WASzwlatRpkKLMkdvPaxoWz60C=
+pMP2DsvHI5keOncCEGzKZT0Q64t2wdaNoCE03wFMp5ll6lMogD6DY-2FKFiODW3SzIk1tND4E11=
+ex0Yj3lueji8c9AYPk-2F17clESg0TYz23YKwiwxGxn8YEwmHhnjJvP6eeFLtE3s-3D>.
+
+
+2201 Brookwood Dr Suite 115, Little Rock, AR 72202
+Unsubscribe
+<https://u345601.ct.sendgrid.net/ls/click?upn=3Du001.8IqVvvndmL-2BEXZfpip9l=
+DZBLACMPGRwJ95Ckx6CmUQGJhGZkLP0CS9KF5jWiDo-2B3mFGh73V2Fh9N4-2BzRMxh8pWrYI2z=
+zlD5NNGO7XQ6cF-2BU5JI7Qj8AwmDVYsHcqnl-2FdbD6K7jC-2BZWNSjPHRgSD2LSs4hBRJ17GS=
+lw1EQXM5nQ0LOJLwqrQJB-2B-2BBH-2FlaCz-2Bm5x74wbhQMe18U0Xk8JdpDg-3D-3DBUkw_kP=
+cYY3UZHlt41sd0VfbJbNvUxN4znGuauvqh80JDgfcFCsffiWHHpzO3h-2Fj7HxCRvK2tatl-2Fp=
+QxwB-2BS2m4NeT80qgp-2BhXv-2FAOi484k4XXykUnxFQ7FM3aUDfwuGb5Frc9hE-2FyC6lj0WA=
+SzwlatRpkBHwj5Cr-2Bz0XgyNW-2BTN6cOSePkpQjd0o94ype5FEsfBn3gTSegHbAIE54mxAM3A=
+3iw2-2B19GwNGw-2FCxWgj5Ws29XEe8K-2FGyxX6N-2FLyaZRRmXjaHUrNVxcutshA9e00M7iGc=
+itLqrtuiVT7hxIRNZ7meo-3D>
+
+--000000000000aaee180661ac9181
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div>Jason and John,=C2=A0</div><div>Obviously, you can&#3=
+9;t be involved in this=C2=A0with more than 4 players in the off-season, bu=
+t would you please pass it along to the PYSA or other soccer clubs=C2=A0in =
+the area?</div><div><div dir=3D"ltr" class=3D"gmail_signature" data-smartma=
+il=3D"gmail_signature"><div dir=3D"ltr"><div><br></div><div><br></div><div>=
+Yours in Educational Athletics,=C2=A0</div><div><a href=3D"https://hihello.=
+com/p/ba765031-cdd0-4537-9538-77d0b57eca03?referer=3Demail_signature&amp;so=
+urce=3Dmanual" rel=3D"noopener" style=3D"display:inline-block" target=3D"_b=
+lank"><img alt=3D"This is Mike Bakker CMAA&#39;s card. Their email is mbakk=
+er@northmen.org. Their phone number is +1 231 348 2104." src=3D"https://cdn=
+.hihello.me/cards/ba765031-cdd0-4537-9538-77d0b57eca03/A5O3EMzdE8P13QTyyULu=
+iQYlzAe2/signature_qrcode.png?generated=3D1781438849485" width=3D"360" styl=
+e=3D"display:inline-block;min-height:100px"></a></div><div><br></div></div>=
+</div></div><br><br><div class=3D"gmail_quote gmail_quote_container"><div d=
+ir=3D"ltr" class=3D"gmail_attr">---------- Forwarded message ---------<br>F=
+rom: <strong class=3D"gmail_sendername" dir=3D"auto">Janna Deering</strong>=
+ <span dir=3D"auto">&lt;<a href=3D"mailto:DeeringJa@tcaps.net">DeeringJa@tc=
+aps.net</a>&gt;</span><br>Date: Tue, Dec 1, 2026 at 5:12=E2=80=AFPM<br>Subj=
+ect: Holiday Storm Futsal Tournament - December 19th<br>To: <br></div><br><=
+br><div dir=3D"ltr"><div><div style=3D"font-family:georgia,serif;font-size:=
+small">Colleagues -</div><div style=3D"font-family:georgia,serif;font-size:=
+small"><br></div><div style=3D"font-family:georgia,serif;font-size:small">T=
+CAPS &amp; TBAYS Soccer Club host a one day indoor futsal tournament each y=
+ear over Holiday break and we are hoping to get some additional High School=
+ teams involved this year (open to U19). If you are willing to pass along t=
+o your soccer coaches, it would be appreciated.</div><div style=3D"font-fam=
+ily:georgia,serif;font-size:small"><br></div><div style=3D"font-family:geor=
+gia,serif;font-size:small">Thank you!</div><br clear=3D"all"></div><div><di=
+v dir=3D"ltr" class=3D"gmail_signature" data-smartmail=3D"gmail_signature">=
+<div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div di=
+r=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"lt=
+r"><div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div dir=3D"ltr"><div=
+ dir=3D"ltr"><div style=3D"font-family:georgia,serif"><div style=3D"font-fa=
+mily:Arial,Helvetica,sans-serif"><div><strong style=3D"color:rgb(102,102,10=
+2);font-family:sans-serif"><font size=3D"4">Janna Deering, CAA</font></stro=
+ng><br style=3D"color:rgb(102,102,102);font-family:sans-serif;font-size:14p=
+x"><span style=3D"font-family:sans-serif;line-height:1.5"><strong><font col=
+or=3D"#3d85c6">Traverse City Area Public Schools</font></strong><br><span s=
+tyle=3D"color:rgb(102,102,102)">LEAP Director | K-8 Athletic Director</span=
+></span></div><div><span style=3D"font-family:sans-serif;line-height:1.5"><=
+span style=3D"color:rgb(102,102,102);font-size:12px"><a href=3D"https://www=
+.google.com/maps/search/1776+N.+Three+Mile+Rd.+Traverse+City,+MI+49696+Offi=
+ce:+%C2%A0231?entry=3Dgmail&amp;source=3Dg">1776 N. Three Mile Rd. Traverse=
+ City, MI 49696</a></span><span style=3D"color:rgb(102,102,102)"><br></span=
+><span style=3D"color:rgb(102,102,102);font-size:12px;line-height:1.5"><b><=
+a href=3D"https://www.google.com/maps/search/1776+N.+Three+Mile+Rd.+Travers=
+e+City,+MI+49696+Office:+%C2%A0231?entry=3Dgmail&amp;source=3Dg">Office:</a=
+></b>=C2=A0<a href=3D"tel:(231)%20933-7481" value=3D"+12319337481" target=
+=3D"_blank">231.933.7481</a></span></span></div><div><span style=3D"font-fa=
+mily:sans-serif;line-height:1.5"><span style=3D"color:rgb(102,102,102);font=
+-size:12px;line-height:1.5"><img src=3D"https://ci3.googleusercontent.com/m=
+ail-sig/AIorK4x5UO4rK7eNxckq8dQ57JJBug1WHPMEtejU0Jmfl-kjHDaF7EOj4REaj7p6xjL=
+uLfPR3JtPjnw" alt=3D"Traverse City Area Public Schools wordmark"><br></span=
+></span></div><div><br></div><div><font face=3D"arial, sans-serif" color=3D=
+"#666666">Follow us on=C2=A0<a href=3D"https://www.facebook.com/TCAPSLEAP" =
+style=3D"color:rgb(17,85,204)" target=3D"_blank">Facebook</a>=C2=A0<a href=
+=3D"https://twitter.com/search?q=3DTCAPSLEAP" style=3D"color:rgb(17,85,204)=
+" target=3D"_blank">Twitter</a>=C2=A0<a href=3D"https://www.instagram.com/t=
+capsleap/" style=3D"color:rgb(17,85,204)" target=3D"_blank">Instagram</a>=
+=C2=A0=C2=A0</font></div></div></div></div></div></div></div></div></div></=
+div></div></div></div></div></div></div></div></div></div><br><br><div clas=
+s=3D"gmail_quote"><div dir=3D"ltr" class=3D"gmail_attr">---------- Forwarde=
+d message ---------<br>From: <strong class=3D"gmail_sendername" dir=3D"auto=
+">LEAP Outreach</strong> <span dir=3D"auto">&lt;<a href=3D"mailto:info@tcap=
+s.net" target=3D"_blank">info@tcaps.net</a>&gt;</span><br>Date: Tue, Dec 1,=
+ 2026 at 5:01=E2=80=AFPM<br>Subject: Holiday Storm Futsal Tournament - Dece=
+mber 19th<br>To:  &lt;<a href=3D"mailto:deeringja@tcaps.net" target=3D"_bla=
+nk">deeringja@tcaps.net</a>&gt;<br></div><br><br><div style=3D"width:100%;m=
+in-height:100vh;background:linear-gradient(0deg,rgba(37,124,185,0.10) 0%,rg=
+ba(37,124,185,0.10) 100%),#fff">
+  <div style=3D"width:600px;margin:auto;padding-top:24px">
+  <div id=3D"m_5072260186071138301m_2717459224466536784email-school-header"=
+ style=3D"font-family:-apple-system,BlinkMacSystemFont,&#39;SF Pro Text&#39=
+;,&#39;Segoe UI&#39;,Roboto,Helvetica,Arial,sans-serif;text-align:center;ma=
+rgin-bottom:24px">
+    <img src=3D"https://core-docs.s3.us-east-1.amazonaws.com/traverse_city_=
+area_public_schools_ar/asset/file/6377/Copy_of_LEAP-logo_color.png" style=
+=3D"height:64px;width:auto;margin:auto">
+    <div style=3D"margin-top:16px">
+      <div style=3D"font-size:20px;font-weight:700;line-height:24px;letter-=
+spacing:0.8px;color:#333333">
+        Learning, Enrichment, Activities, &amp; Performance
+      </div>
+      <div style=3D"font-size:12px;font-weight:450;line-height:16px;letter-=
+spacing:0.4px;color:#333333">
+       =20
+      </div>
+    </div>
+  </div>
+  <div id=3D"m_5072260186071138301m_2717459224466536784email-message-contai=
+ner" style=3D"border-radius:4px;border-top:8px solid;border-color:#257cb9;b=
+ackground:#fff;padding:16px">
+  <b style=3D"font-weight:normal" id=3D"m_5072260186071138301m_271745922446=
+6536784docs-internal-guid-2b97bdbf-7fff-65fb-66ea-1bba95c8707c"></b><p styl=
+e=3D"text-align:center;line-height:1.2;background-color:#ffffff;margin-top:=
+12pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt"><span style=3D"font-family=
+:Lato,sans-serif;color:#ba372a;font-size:13.999999999999998pt;background-co=
+lor:transparent;font-weight:700;font-style:normal;font-variant:normal;text-=
+decoration:none;vertical-align:baseline;white-space:pre-wrap"><strong>TBAYS=
+ and TCAPS LEAP have partnered together to bring you a fun=C2=A0</strong></=
+span></p><p style=3D"text-align:center;line-height:1.2;background-color:#ff=
+ffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt"><span style=
+=3D"font-family:Lato,sans-serif;color:#ba372a;font-size:13.999999999999998p=
+t;background-color:transparent;font-weight:700;font-style:normal;font-varia=
+nt:normal;text-decoration:none;vertical-align:baseline;white-space:pre-wrap=
+"><strong>Holiday Futsal Tournament over Holiday Break!</strong></span></p>=
+<p style=3D"margin-top:0;margin-bottom:0">=C2=A0</p><p style=3D"margin-top:=
+0;margin-bottom:0">=C2=A0</p><p style=3D"text-align:center;line-height:1.2;=
+background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 1=
+2pt 0pt"><span style=3D"font-family:Lexend,sans-serif;color:#ba372a;font-si=
+ze:12pt;background-color:transparent;font-weight:700;font-style:normal;font=
+-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pr=
+e-wrap"><strong><img src=3D"https://apptegy-alerts-attachments-production.s=
+3.amazonaws.com/6f477927-8b97-4851-aad3-0c3527fb0e97/pasted-image-179616117=
+0716-1.png" width=3D"483" height=3D"483" style=3D"display:inline-block;padd=
+ing:0 0 19px 0"></strong></span></p><b style=3D"font-weight:normal" id=3D"m=
+_5072260186071138301m_2717459224466536784docs-internal-guid-0346618e-7fff-6=
+875-a26a-945178f0e9d3"></b><p style=3D"text-align:center;line-height:1.38;m=
+argin-top:0pt;margin-bottom:11pt"><span style=3D"font-family:Lato,sans-seri=
+f;color:#333333;font-size:11.5pt;background-color:transparent;font-weight:7=
+00;font-style:normal;font-variant:normal;text-decoration:none;vertical-alig=
+n:baseline;white-space:pre-wrap"><strong>Who: </strong></span><span style=
+=3D"font-family:Lato,sans-serif;color:#333333;font-size:11.5pt;background-c=
+olor:transparent;font-weight:400;font-style:normal;font-variant:normal;text=
+-decoration:none;vertical-align:baseline;white-space:pre-wrap">Boys and Gir=
+ls Grades Ages U8 - U19</span></p><p style=3D"text-align:center;line-height=
+:1.38;margin-top:0pt;margin-bottom:11pt"><span style=3D"font-family:Lato,sa=
+ns-serif;color:#333333;font-size:11.5pt;background-color:transparent;font-w=
+eight:700;font-style:normal;font-variant:normal;text-decoration:none;vertic=
+al-align:baseline;white-space:pre-wrap"><strong>What: </strong></span><span=
+ style=3D"font-family:Lato,sans-serif;color:#333333;font-size:11.5pt;backgr=
+ound-color:transparent;font-weight:400;font-style:normal;font-variant:norma=
+l;text-decoration:none;vertical-align:baseline;white-space:pre-wrap">5 v 5 =
+Futsal Tournament (2 game guarantee)</span></p><p style=3D"text-align:cente=
+r;line-height:1.38;margin-top:0pt;margin-bottom:11pt"><span style=3D"font-f=
+amily:Lato,sans-serif;color:#333333;font-size:11.5pt;background-color:trans=
+parent;font-weight:700;font-style:normal;font-variant:normal;text-decoratio=
+n:none;vertical-align:baseline;white-space:pre-wrap"><strong>Where: </stron=
+g></span><span style=3D"font-family:Lato,sans-serif;color:#333333;font-size=
+:11.5pt;background-color:transparent;font-weight:400;font-style:normal;font=
+-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pr=
+e-wrap">Traverse City East and West Middle School Middle School Gyms</span>=
+</p><p style=3D"text-align:center;line-height:1.38;margin-top:0pt;margin-bo=
+ttom:11pt"><span style=3D"font-family:Lato,sans-serif;color:#333333;font-si=
+ze:11.5pt;background-color:transparent;font-weight:700;font-style:normal;fo=
+nt-variant:normal;text-decoration:none;vertical-align:baseline;white-space:=
+pre-wrap"><strong>When: </strong></span><span style=3D"font-family:Lato,san=
+s-serif;color:#333333;font-size:11.5pt;background-color:transparent;font-we=
+ight:400;font-style:normal;font-variant:normal;text-decoration:none;vertica=
+l-align:baseline;white-space:pre-wrap">Saturday, December 19, 2006 @ 9:00 A=
+M</span></p><p style=3D"text-align:center;line-height:1.38;margin-top:0pt;m=
+argin-bottom:11pt"><span style=3D"font-family:Lato,sans-serif;color:#333333=
+;font-size:11.5pt;background-color:transparent;font-weight:700;font-style:n=
+ormal;font-variant:normal;text-decoration:none;vertical-align:baseline;whit=
+e-space:pre-wrap"><strong>Registration Deadline:</strong></span><span style=
+=3D"font-family:Lato,sans-serif;color:#333333;font-size:11.5pt;background-c=
+olor:transparent;font-weight:400;font-style:normal;font-variant:normal;text=
+-decoration:none;vertical-align:baseline;white-space:pre-wrap"> Sunday, Dec=
+ember 13th</span></p><p style=3D"margin-top:0;margin-bottom:0">=C2=A0</p><p=
+ style=3D"text-align:center;line-height:1.38;margin-top:0pt;margin-bottom:0=
+pt"><a rel=3D"noopener noreferrer nofollow" style=3D"text-decoration:none" =
+href=3D"https://u345601.ct.sendgrid.net/ls/click?upn=3Du001.RWDS-2BoMiNscCf=
+C2a-2Fnl4qXxhiKo33lDUWVzg9oVhMD21LGyzTGRKm1rfWEcm5zMcMvlpJHhCxXITA0TVDz15rq=
+wiqtR1tFk5rr9rPk4gVubVsoklS6B7b-2B-2BuGLXgZ9xRbEWW_kPcYY3UZHlt41sd0VfbJbNvU=
+xN4znGuauvqh80JDgfcFCsffiWHHpzO3h-2Fj7HxCRvK2tatl-2FpQxwB-2BS2m4NeT80qgp-2B=
+hXv-2FAOi484k4XXykUnxFQ7FM3aUDfwuGb5Frc9hE-2FyC6lj0WASzwlatRpkAi849pvmctksj=
+i2ZkQlHY-2BWIcFV-2BrORbD3N1WekcbZpb-2FDeY7ZN4jfUg3NLA51-2BP6qaj4FWYTZahMdri=
+HjgBbOGF3KxXGY7XP8wX9n-2BJyVygT-2FmvEj4vNaqKoo-2Bd-2B7H8r6hAJ1mUe4Qn6Al-2FR=
+-2Fv9VM-3D" target=3D"_blank"><span style=3D"font-family:Lato,sans-serif;co=
+lor:#1155cc;font-size:16pt;background-color:transparent;font-weight:700;fon=
+t-style:normal;font-variant:normal;text-decoration:underline;vertical-align=
+:baseline;white-space:pre-wrap"><strong><u>Holiday Storm Futsal Tournament =
+Registration</u></strong></span></a></p><p style=3D"margin-top:0;margin-bot=
+tom:0">=C2=A0</p><p style=3D"text-align:center;line-height:1.38;margin-top:=
+0pt;margin-bottom:0pt"><span style=3D"font-family:Lato,sans-serif;color:#00=
+0000;font-size:13pt;background-color:#ffffff;font-weight:700;font-style:nor=
+mal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-=
+space:pre-wrap"><strong>If you have questions email </strong></span><a rel=
+=3D"noopener noreferrer nofollow" href=3D"mailto:deeringja@tcaps.net" targe=
+t=3D"_blank"><span style=3D"font-family:Lato,sans-serif;color:#000000;font-=
+size:13pt;background-color:#ffffff;font-weight:700;font-style:normal;font-v=
+ariant:normal;text-decoration:none;vertical-align:baseline;white-space:pre-=
+wrap"><strong>deeringja@tcaps.net</strong></span></a></p><p style=3D"margin=
+-top:0;margin-bottom:0"><br><br></p>=20
+  </div>
+  <div id=3D"m_5072260186071138301m_2717459224466536784email-footer" style=
+=3D"padding:24px 104px;font-size:11px;line-height:12px;text-align:center;co=
+lor:#747474;background-color:#fbfbfb">
+    <div id=3D"m_5072260186071138301m_2717459224466536784email-footer-text"=
+>
+      <p style=3D"margin:0;white-space:nowrap">
+        <span>powered=C2=A0by</span>
+        <img src=3D"https://public-assets.apptegy.net/email/logos/thrillsha=
+re_logo.png" width=3D"60" height=3D"11" style=3D"margin-left:8px;vertical-a=
+lign:middle">
+      </p>
+    </div>
+    <p style=3D"font-size:11px;color:#747474">
+      You&#39;re receiving this email on behalf of Learning, Enrichment, Ac=
+tivities, &amp; Performance. If
+      you have any questions about how we process data you can view our
+      <a href=3D"https://u345601.ct.sendgrid.net/ls/click?upn=3Du001.3bUr3J=
+j6hEqcIrymqBBc-2F6JOkGRCjCUYqSRsp8WGrlg5P4qIZ4XnQhOtAR1funq1-l15_kPcYY3UZHl=
+t41sd0VfbJbNvUxN4znGuauvqh80JDgfcFCsffiWHHpzO3h-2Fj7HxCRvK2tatl-2FpQxwB-2BS=
+2m4NeT80qgp-2BhXv-2FAOi484k4XXykUnxFQ7FM3aUDfwuGb5Frc9hE-2FyC6lj0WASzwlatRp=
+kKLMkdvPaxoWz60CpMP2DsvHI5keOncCEGzKZT0Q64t2wdaNoCE03wFMp5ll6lMogD6DY-2FKFi=
+ODW3SzIk1tND4E11ex0Yj3lueji8c9AYPk-2F17clESg0TYz23YKwiwxGxn8YEwmHhnjJvP6eeF=
+LtE3s-3D" target=3D"_blank">Privacy Policy</a>.
+    </p>
+    <p style=3D"font-size:11px;color:#747474">
+      2201 Brookwood Dr Suite 115, Little Rock, AR 72202
+    </p>
+    <div><span><a href=3D"https://u345601.ct.sendgrid.net/ls/click?upn=3Du0=
+01.8IqVvvndmL-2BEXZfpip9lDZBLACMPGRwJ95Ckx6CmUQGJhGZkLP0CS9KF5jWiDo-2B3mFGh=
+73V2Fh9N4-2BzRMxh8pWrYI2zzlD5NNGO7XQ6cF-2BU5JI7Qj8AwmDVYsHcqnl-2FdbD6K7jC-2=
+BZWNSjPHRgSD2LSs4hBRJ17GSlw1EQXM5nQ0LOJLwqrQJB-2B-2BBH-2FlaCz-2Bm5x74wbhQMe=
+18U0Xk8JdpDg-3D-3DBUkw_kPcYY3UZHlt41sd0VfbJbNvUxN4znGuauvqh80JDgfcFCsffiWHH=
+pzO3h-2Fj7HxCRvK2tatl-2FpQxwB-2BS2m4NeT80qgp-2BhXv-2FAOi484k4XXykUnxFQ7FM3a=
+UDfwuGb5Frc9hE-2FyC6lj0WASzwlatRpkBHwj5Cr-2Bz0XgyNW-2BTN6cOSePkpQjd0o94ype5=
+FEsfBn3gTSegHbAIE54mxAM3A3iw2-2B19GwNGw-2FCxWgj5Ws29XEe8K-2FGyxX6N-2FLyaZRR=
+mXjaHUrNVxcutshA9e00M7iGcitLqrtuiVT7hxIRNZ7meo-3D" target=3D"_blank">Unsubs=
+cribe</a></span></div>
+  </div>
+  </div>
+</div>
+<img src=3D"https://u345601.ct.sendgrid.net/wf/open?upn=3Du001.blpw8PtANhJW=
+Em2asBwYaXhy1sWsY3QU7Uvo7ctWFaMh8C7K30klApyqSAa86JghrwFacb5BacZz1MF-2FRCerP=
+JRsO0LWl-2FTxgjFEiqLG7Hmc5vZinojUzc14GxAvd5-2B-2BDT9bEfnspUAWcYARXeSNsERrW8=
+35kaUR57XmB4POYYn62j0F-2BN87RTyvRiHVtQRETATPR26rfQyi1dHh1QJ75kgj76aKVSiWHCX=
+oAjKwWU9seSMWloqaLpDAmILcHNCtCxAu-2BCvd33qfrnkvufd-2FE-2BjE3IeiX6T-2BxqsqJ2=
+7L-2FPY-3D" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:=
+1px!important;width:1px!important;border-width:0!important;margin-top:0!imp=
+ortant;margin-bottom:0!important;margin-right:0!important;margin-left:0!imp=
+ortant;padding-top:0!important;padding-bottom:0!important;padding-right:0!i=
+mportant;padding-left:0!important">
+</div></div>
+</div></div>
+
+--000000000000aaee180661ac9181--
